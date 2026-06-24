@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+.ipynb_checkpoints/
+data/raw/*.csv
+vector_store/*
+!vector_store/.gitkeep
+.DS_Store
+data/
