@@ -12,9 +12,7 @@ NARRATIVE_COL = "Consumer complaint narrative"
 PRODUCT_COL = "Product"
 
 # The four products this project cares about.
-# NOTE: CFPB raw data sometimes uses slightly different names
-# (e.g. "Credit card or prepaid card"). Adjust this mapping after
-# you look at df["Product"].unique() in your own data.
+
 TARGET_PRODUCTS = {
     "Credit card": "Credit Card",
     "Credit card or prepaid card": "Credit Card",
@@ -27,7 +25,7 @@ TARGET_PRODUCTS = {
 }
 
 # Common boilerplate phrases consumers often start complaints with.
-# Add more here as you discover them in your own data.
+
 BOILERPLATE_PATTERNS = [
     r"i am writing to file a complaint",
     r"i am writing this complaint",
