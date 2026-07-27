@@ -1,0 +1,48 @@
+# Byte-compiled / cache
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Environment variables / secrets
+.env
+*.env.local
+
+# Vector store (large, regenerated via `python -m src.build_index`)
+vector_store/*
+!vector_store/.gitkeep
+
+# Processed data (regenerated via `python -m src.build_index`)
+data/raw/*
+data/processed/*
+!data/processed/.gitkeep
+data/
+
+# Large raw data (keep the shipped sample, ignore any full CFPB export the
+# user drops in locally)
+data/raw/*.zip
+data/raw/complaints_full.csv
+
+# OS / editor cruft
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Build artifacts
+build/
+dist/
+*.egg-info/
+
+# Logs
+*.log

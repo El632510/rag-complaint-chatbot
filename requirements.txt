@@ -1,0 +1,33 @@
+# Core data handling
+pandas>=2.0.0
+numpy>=1.24.0
+
+# LangChain (chunking, embedding/LLM wrappers)
+langchain>=0.2.0
+langchain-community>=0.2.0
+langchain-text-splitters>=0.2.0
+langchain-huggingface>=0.0.3
+
+# Vector store
+chromadb>=0.5.0
+
+# Embeddings and open-source LLM
+sentence-transformers>=2.7.0
+transformers>=4.40.0
+torch>=2.2.0
+
+# UI
+gradio>=4.30.0
+
+# Notebooks / EDA
+jupyter>=1.0.0
+nbformat>=5.10.0
+nbconvert>=7.16.0
+matplotlib>=3.8.0
+
+# Testing
+pytest>=8.0.0
+pytest-cov>=5.0.0
+
+# Utilities
+tqdm>=4.66.0
